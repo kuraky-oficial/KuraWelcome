@@ -1,0 +1,4 @@
+name: WelcomeK
+version: '1.0-SNAPSHOT'
+main: com.kuraky.welcomeK.WelcomeK
+api-version: '1.18'
